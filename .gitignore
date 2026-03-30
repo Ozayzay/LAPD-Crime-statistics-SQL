@@ -1,0 +1,14 @@
+# Work in progress
+scriptstodo/
+
+# Internal docs
+PROJECT_SUMMARY.md
+PROJECT_WALKTHROUGH.md
+
+# Data files (too large for git)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
